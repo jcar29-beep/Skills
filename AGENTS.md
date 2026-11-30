@@ -196,6 +196,26 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 - Profile or measure before making performance-driven architectural changes.
 - Consider performance implications when working with large datasets or high-frequency operations.
 
+## 15. Commits and Versioning
+
+**Make repository history and release impact clear.**
+
+### Conventional Commits
+
+- Use `type(optional-scope)!: concise, imperative description` when the repository uses Conventional Commits.
+- Use an appropriate type: `feat`, `fix`, `docs`, `test`, `refactor`, `build`, or `chore`.
+- Keep each commit focused on one coherent change.
+- Use `!` or a `BREAKING CHANGE:` footer for incompatible public API or behavior changes; document migration guidance when applicable.
+- Inspect `git diff` and `git status` before committing. Never include secrets, generated files, or unrelated user changes.
+
+### Semantic Versioning
+
+- Follow `MAJOR.MINOR.PATCH` for released public APIs when the project uses SemVer.
+- Increment `MAJOR` for incompatible changes, `MINOR` for backwards-compatible features, and `PATCH` for backwards-compatible fixes.
+- Use prerelease identifiers only for prereleases.
+- Do not infer a version bump solely from a commit type; assess the public API and documented release process.
+- Coordinate breaking changes, deprecations, and version bumps with the project’s release policy.
+
 ---
 
 ## Final Engineering Principles
